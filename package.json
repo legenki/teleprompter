@@ -32,22 +32,16 @@
     "lint:fix": "eslint --ext .js . --fix",
     "audit": "npm audit",
     "audit:fix": "npm audit fix",
-    "dev:web": "vite --config vite.config.web.js",
-    "dev:ext": "vite build --config vite.config.ext.js --watch",
+    "dev:web":   "vite --config vite.config.web.js",
+    "dev:ext":   "vite build --config vite.config.ext.js --watch",
     "build:web": "vite build --config vite.config.web.js",
     "build:ext": "vite build --config vite.config.ext.js",
-    "build": "npm run build:web && npm run build:ext && npm run build:firefox && npm run build:interview",
-    "test": "node --test test/copilot.test.js test/relay.test.js test/live.test.js",
-    "build:firefox": "vite build --config vite.config.firefox.js",
-    "phone": "node copilot-server.js",
-    "build:interview": "vite build --config vite.config.interview.js"
+    "build":     "npm run build:web && npm run build:ext"
   },
   "dependencies": {
-    "@huggingface/transformers": "^4.3.0",
     "express": "^4.18.2",
     "jquery": "^4.0.0",
-    "socket.io": "^4.5.4",
-    "ws": "^8.22.0"
+    "socket.io": "^4.5.4"
   },
   "devDependencies": {
     "eslint": "^8.57.0",
